@@ -1,3 +1,5 @@
+import java.util.Locale;
+
 /**
  * Exercise (Chapter 1: Introduction to Java) — Strings and StringBuilder.
  *
@@ -26,6 +28,14 @@ public class FirstLetters {
      */
     public static String firstLetters(String words) {
         // TODO: complete
-        return "";
+        String[] arr = words.split(" ");
+        int len = arr.length;
+        String result = "";
+        for(int i = 0; i < len;){
+            result = result + arr[i].substring(0,1).toUpperCase();
+            i++;
+        }
+
+        return result;
     }
 }
