@@ -7,7 +7,7 @@ public class Rectangle {
 
   /**
    * Constructs a rectangle with the given dimensions.
- ;;  *
+   *
    * @param w the width of the rectangle
    * @param h the height of the rectangle
    */
