@@ -3,8 +3,8 @@ public class Rectangle {
     private double height;
 
     public Rectangle(double w,double h){
-        this.width=w;
-        this.height=h;
+        this.width = w;
+        this.height = h;
     }
 
     public double area(){
@@ -12,18 +12,17 @@ public class Rectangle {
     }
 
     /**
-     * scales the rectangle
-     * @param factor
+     * Scales the rectangle by the given factor.
+     *
+     * @param factor the scaling factor
      */
+
     public void scale(double factor) {
       width = width * factor;
       height = height * factor;
     }
 
     public boolean isLargerThan(Rectangle other){
-        if(area() > other.area())
-            return true;
-        else
-            return false;
+        return area() > other.area();
     }
 }
