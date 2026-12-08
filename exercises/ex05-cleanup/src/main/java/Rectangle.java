@@ -8,7 +8,7 @@ public class Rectangle {
     }
 
     public double area(){
-        return width*height;
+        return width * height;
     }
 
     /**
